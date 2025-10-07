@@ -1,0 +1,47 @@
+.sprite {
+    background-image: url('descarga.png');
+    background-repeat: no-repeat;
+    display: inline-block;
+}
+
+/* Icono 1 */
+.icono1 {
+    width: 92px; /* Ancho del icono */
+    height: 82px; /*Alto del icono */
+    background-position: 0 0; /* Posición en el sprite */
+}
+
+/* Icono 2 */
+.icono2 {
+    width: 75px; 
+    height: 92px; 
+    background-position: -75px 0;
+}
+
+/* Icono 3 */ 
+.icono3 {
+    width: 75px; 
+    height: 85px; 
+    background-position: -140px 0; 
+}
+
+/* Icono 4 */
+.icono4 {
+    width: 75px; 
+    height: 90px; 
+    background-position: -210px 0; 
+}
+
+/* Icono 5 */
+.icono5 {
+    width: 50px; 
+    height: 150px; 
+    background-position: -100px 0; 
+}
+
+/* Icono 6 */
+.icono6 {
+    width: 50px; 
+    height: 150px; 
+    background-position: -100px 0; 
+}
